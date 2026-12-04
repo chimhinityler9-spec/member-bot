@@ -86,7 +86,7 @@ export function Dashboard() {
       title: 'Methods & Tutorials',
       description: 'The complete archive of proven methods and guides.',
       badge: 'Discord',
-      onClick: () => window.open('https://discord.gg/ezbeam', '_blank'),
+      onClick: () => window.open('https://discord.gg/Uk47QkTHtN', '_blank'),
     },
     {
       icon: ChartColumn,
