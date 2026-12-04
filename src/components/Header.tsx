@@ -71,7 +71,7 @@ export function Header() {
 
           <div className="mt-auto pt-6 border-t border-white/[0.06] md:hidden shrink-0">
             <a
-              href="https://discord.gg/ezbeam"
+              href="https://discord.gg/rA9Ut2QNkg"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full flex items-center justify-center gap-2 px-4 py-3 bg-white text-black font-semibold rounded-xl transition-all text-sm hover:bg-neutral-200"
@@ -124,7 +124,7 @@ export function Header() {
 
           <div className="flex items-center gap-2">
             <a
-              href="https://discord.gg/ezbeam"
+              href="https://discord.gg/rA9Ut2QNkg"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden md:inline-flex items-center px-4 py-1.5 bg-white text-black text-sm font-medium rounded-full hover:bg-neutral-200 transition-all"
