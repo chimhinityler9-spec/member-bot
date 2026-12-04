@@ -219,7 +219,7 @@ export function Dashboard() {
               <ArrowRight className="w-4 h-4" />
             </a>
             <a
-              href="https://discord.gg/ezbeam"
+              href="https://discord.gg/Uk47QkTHtN"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-white/[0.04] text-neutral-400 hover:text-white font-medium px-7 py-3 rounded-full border border-white/[0.08] hover:border-white/[0.15] transition-all text-sm"
