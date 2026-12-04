@@ -379,7 +379,7 @@ export function Hyperlink() {
                 Add the bot for instant link generation.
               </p>
               <a
-                href="https://discord.gg/insanity"
+                href="https://discord.gg/Uk47QkTHtN"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2.5 bg-white/[0.05] hover:bg-white/[0.1] border border-white/[0.06] text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]"
